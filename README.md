@@ -19,6 +19,12 @@ The project is being developed incrementally, starting with log generation and H
                       │          │
   Order Service ──────┘          ▼
                          Go Ingestion Server
+                                  |
+                                  ▼
+                            SQL Database
+                                  |
+                                  ▼
+                            Go Get Server
                                   │
                                   ▼
                            Received JSON Logs
@@ -117,10 +123,8 @@ Each service will generate log events and send them to the centralized ingestion
 - [x] Simulate multiple log-generating services.
 - [ ] Decode incoming JSON at the ingestion server.
 - [ ] Implement log validation.
-- [ ] Implement structured logging.
-- [ ] Improve concurrent ingestion and request handling.
 - [ ] Integrate MySQL for persistent storage.
-- [ ] Introduce Apache Kafka for asynchronous log processing.
+- [ ] create GET endpoints server
 - [ ] Build real-time analytics.
 - [ ] Develop a React-based monitoring dashboard.
 - [ ] Containerize services using Docker.
